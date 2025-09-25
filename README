@@ -1,0 +1,16 @@
+# Wavs-DAWS
+
+A modern digital audio workstation and media server, built with React, Express, MongoDB, Docker, and more.
+
+## Monorepo Structure
+
+- **/client** : React app with MUI, React Query, Framer Motion, etc.
+- **/server** : Express backend, MongoDB, JWT, PayPal, Socket.io
+- **/daw** : Custom React/Webpack DAW
+
+## Quickstart
+
+```sh
+git clone https://github.com/NishadThinking101/Wavs-daws.git
+cd Wavs-daws
+docker-compose up --build
